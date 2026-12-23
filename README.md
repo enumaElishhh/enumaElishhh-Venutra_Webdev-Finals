@@ -47,7 +47,7 @@ AlaWabalo/
    ```json
    {"username": "ana", "password": "password123", "display_name": "Ana"}
    ```
-2. Copy the `token` from the response.
+2. Copy the `token` from the response. 
 3. Paste it into **Authorize** in `/docs` (or choose **Bearer Token** in Postman).
 
 ## Note on Restarts
