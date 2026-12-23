@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About</title>
+	<link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body data-page="about" data-auth="any" data-root="../">
+
+	<header id="top_bar">
+		<a id="logo" href="../index.html">AlaWabalo</a>
+		<nav id="nav_links">
+			<a href="about.html">About</a>
+			<a class="btn btn_outline" href="login.html">Log in</a>
+			<a class="btn btn_orange" href="signup.html">Sign up</a>
+		</nav>
+	</header>
+
+	<div id="page_layout">
+
+		<main id="main_column">
+			<h2>About Ala<span class="orange">Wabalo</span></h2>
+
+			<section id="box_about_why" class="card">
+				<h3>Why AlaWabalo?</h3>
+				<p>AI systems and trackers watch what we do online. Alawabalo is a small prototype that shows a
+				community site can respect privacy, keep users secure, and still let people speak freely.</p>
+			</section>
+
+			<section id="box_about_privacy" class="card">
+				<h3>Privacy terms</h3>
+				<ul>
+					<li>We only store your username, display name, posts, comments and a password hash.</li>
+					<li>Everything is saved in the server's database.</li>
+					<li>Only you can delete your posts and comments.</li>
+				</ul>
+			</section>
+
+			<section id="box_about_security" class="card">
+				<h3>Security</h3>
+				<ul>
+					<li>Passwords are hashed, never saved as plain text.</li>
+					<li>Logging in gives you a token that expires after 60 minutes.</li>
+					<li>User text is shown as plain text so it cannot run as code.</li>
+				</ul>
+			</section>
+		</main>
+	</div>
+
+	<footer id="site_footer">
+		AlaWabalo - a small community with no tracking.
+		<a href="about.html">About</a>
+	</footer>
+
+	<script src="../src/js/api.js"></script>
+	<script src="../src/js/main.js"></script>
+</body>
+</html>

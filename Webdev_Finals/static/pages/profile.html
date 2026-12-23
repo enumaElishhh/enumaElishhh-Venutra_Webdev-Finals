@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Profile - AlaWabalo</title>
+	<link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body data-page="profile" data-auth="required" data-root="../">
+
+	<header id="top_bar">
+		<a id="logo" href="../index.html">AlaWabalo</a>
+		<nav id="nav_links">
+			<a href="about.html">About</a>
+			<a class="btn btn_outline" href="login.html">Log in</a>
+			<a class="btn btn_orange" href="signup.html">Sign up</a>
+		</nav>
+	</header>
+
+	<div id="page_layout">
+
+		<main id="main_column">
+
+			<section id="box_profile_header" class="card">
+				<div id="profile_banner"></div>
+
+				<div id="row_profile_main">
+					<div id="profile_avatar"></div>
+
+					<div id="box_profile_info">
+						<h2 id="profile_name"></h2>
+						<p id="profile_handle" class="muted"></p>
+						<p id="profile_joined" class="muted"></p>
+					</div>
+				</div>
+			</section>
+
+			<p id="message" class="message" hidden></p>
+
+			<section id="profile_posts"></section>
+
+		</main>
+	</div>
+
+	<footer id="site_footer">
+		AlaWabalo - a small community with no tracking.
+		<a href="about.html">About</a>
+	</footer>
+
+	<script src="../src/js/api.js"></script>
+	<script src="../src/js/main.js"></script>
+</body>
+</html>
