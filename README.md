@@ -40,20 +40,6 @@ AlaWabalo/
 - **Users:** Can view and create posts and comments.
 - **Owners:** Only the author can delete their own post or comment (deleting a post deletes its comments).
 
-## API Endpoints
-
-| Method | Route | Login Needed? | What it does |
-| :--- | :--- | :--- | :--- |
-| `POST` | `/api/signup` | No | Create an account |
-| `POST` | `/api/login` | No | Log in & get a token |
-| `GET` | `/api/me` | Yes | Get your account info |
-| `GET` | `/api/users/{username}` | Yes | View a user profile & posts |
-| `GET` | `/api/posts` | Yes | Get all posts |
-| `POST` | `/api/posts` | Yes | Create a post |
-| `GET` | `/api/posts/{id}` | Yes | Get one post with comments |
-| `DELETE` | `/api/posts/{id}` | Owner only | Delete a post |
-| `POST` | `/api/posts/{id}/comments` | Yes | Add a comment |
-| `DELETE` | `/api/comments/{id}` | Owner only | Delete a comment |
 
 ## Testing the API
 
